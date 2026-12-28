@@ -1,0 +1,5 @@
+__pycache__/
+.godot/
+export/
+*.tmp
+.DS_Store

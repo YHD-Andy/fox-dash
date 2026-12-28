@@ -4,10 +4,12 @@
 左右溢出裁切; @2x/@3x 邻近放大 = iOS 启动屏 imageset (scaleAspectFill 同语义)。
 同图写双端 assets/splash_menu.png 供引擎 boot splash (邻近采样保像素风)。
 v7.9.2: 宽 x1.5; logo 顶边 = 主菜单相对位 (96/360 => 104/390), x 居中恒定。"""
+import os
 from PIL import Image
 
-R = "/Users/yhd/hermes-workplace/pixel-runner/godot"
-M = "/Users/yhd/hermes-workplace/pixel-runner-mobile/godot"
+_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R = os.path.join(_ROOT, "game/desktop")
+M = os.path.join(_ROOT, "game/mobile")
 W, H = 1266, 390
 BG = (21, 19, 52, 255)          # 天空顶色 = boot_splash bg_color
 

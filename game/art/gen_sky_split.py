@@ -9,7 +9,8 @@ import math
 import random
 import sys
 
-sys.path.insert(0, "/Users/yhd/hermes-workplace/pixel-runner/art")
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gen_bg as G
 from PIL import Image
 
@@ -142,8 +143,9 @@ def make():
     return static, scroll, moonimg
 
 
-for root in ("/Users/yhd/hermes-workplace/pixel-runner/godot",
-             "/Users/yhd/hermes-workplace/pixel-runner-mobile/godot"):
+_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+for root in (os.path.join(_ROOT, "game/desktop"),
+             os.path.join(_ROOT, "game/mobile")):
     s, sc, mi = make()
     s.save(root + "/assets/bg/layer_sky_static.png")
     sc.save(root + "/assets/bg/layer_sky_scroll.png")

@@ -3,11 +3,13 @@
 只改雪/砖边界像素: 雪滴入砖面 (溢出) + 砖棱顶入雪 (互锁) + 两端雪滴角。
 其余像素 (雪帽内部/砖体/冰锥) 原样保留。预览用, 不入游戏。"""
 import math
+import os
 import random
 from PIL import Image
 
-SRC = "/Users/yhd/hermes-workplace/pixel-runner/godot/assets/platforms/platform_row_%d.png"
-OUT = "/Users/yhd/hermes-workplace/pixel-runner/art/preview_platform_v2.png"
+_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SRC = os.path.join(_ROOT, "game/desktop/assets/platforms", "platform_row_%d.png")
+OUT = os.path.join(_ROOT, "game/art", "preview_platform_v2.png")
 
 TONE_MID = (222, 236, 248)
 TONE_LOW = (200, 222, 242)

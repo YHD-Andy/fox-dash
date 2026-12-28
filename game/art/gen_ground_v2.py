@@ -209,7 +209,9 @@ def main():
             out.paste(sep, (0, y))
             y += 4
     out = out.resize((W * 2, out.height * 2), Image.NEAREST)
-    path = "/Users/yhd/hermes-workplace/pixel-runner/art/preview_ground_v2.png"
+    import os as _os
+    path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),
+                         "preview_ground_v2.png")
     out.save(path)
     print("saved", path, out.size)
 

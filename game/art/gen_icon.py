@@ -18,9 +18,11 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import PAL
 
 S = 128
-REF = ("/Users/yhd/.hermes/profiles/game/cache/documents/native-inputs/"
-       "b61a9939b7759c1f474fae11f8cfa901dba272f2b9436593a50176ee526c11cf/"
-       "dashboard_20261218_113308_0b743101_2026-12-18_2.23.15.png")
+REF = os.environ.get("FOX_REF_ICON",
+                     os.path.expanduser("~/.hermes/profiles/game/cache/"
+                                        "documents/native-inputs/"
+                                        "b61a9939b7759c1f474fae11f8cfa901dba272f2b9436593a50176ee526c11cf/"
+                                        "dashboard_20261218_113308_0b743101_2026-12-18_2.23.15.png"))
 OUT = os.path.join(os.path.dirname(__file__), "out")
 os.makedirs(OUT, exist_ok=True)
 
