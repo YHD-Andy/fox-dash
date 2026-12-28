@@ -1,13 +1,13 @@
-# Snow Fox Dash · 雪狐快跑
+# Fox Dash · 雪狐快跑
 
-像素风无尽跑酷游戏（Pixel endless runner）。操控雪狐在雪原奔跑：点按/空格跳跃，松手截断跳跃高度，空中再按二段跳；躲避岩石、冰锥、雪人与滚动雪球；拾取金币与爱心；随时暂停休息。离线单机、无账号、无广告、无内购。
+像素风跑酷游戏，操控雪狐在雪地奔跑：点按/空格跳跃，松手截断跳跃高度，空中再按使用二段跳；躲避岩石、冰锥、雪人与滚动雪球；拾取金币以获得分数；可随时暂停。离线单机、无账号、无广告、无内购。
 
-A pixel-art endless runner. Guide the snow fox across the tundra: tap/space to jump, release to cut the jump, tap again to double-jump. Dodge rocks, ice spikes, snowmen and rolling snowballs; collect coins and hearts; pause anytime. Fully offline, no account, no ads, no IAP.
+A pixel-art runner. Guide the snow fox across the tundra: tap/space to jump, release to cut the jump, tap again in the air to double-jump. Dodge rocks, ice spikes, snowmen and rolling snowballs; collect coins to earn points; can be paused anytime. Fully offline, no account, no ads, no IAP.
 
 ![menu](docs/screenshots/menu.png)
 ![gameplay](docs/screenshots/gameplay.png)
 
-## 下载 v1.0（GitHub Releases）
+## 下载
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
