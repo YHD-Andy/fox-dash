@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://npiw2hjo2vp4"
+path="res://.godot/imported/03 Calm Ambient 2.mp3-1a4d31becf99bfa04b5bb083e55686bb.mp3str"
+
+[deps]
+
+source_file="res://assets/music/03 Calm Ambient 2.mp3"
+dest_files=["res://.godot/imported/03 Calm Ambient 2.mp3-1a4d31becf99bfa04b5bb083e55686bb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

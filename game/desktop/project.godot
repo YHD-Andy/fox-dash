@@ -1,0 +1,41 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Fox Dash"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.png"
+; 启动闪屏: 菜单背景合成图 (844x390) 满屏拉伸 + 邻近采样 (像素风)
+boot_splash/bg_color=Color(0.0824, 0.0745, 0.2039, 1)
+boot_splash/show_image=true
+boot_splash/image="res://assets/splash_menu.png"
+boot_splash/fullsize=true
+boot_splash/stretch_mode=4   ; v7.9.2: Cover = 等比放大铺满+溢出裁切 (任意屏幅填满)
+boot_splash/use_filter=false
+
+[autoload]
+
+Game="*res://scripts/game.gd"
+BGM="*res://scripts/bgm.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
