@@ -11,8 +11,8 @@ A pixel-art runner. Guide the snow fox across the tundra: tap/space to jump, rel
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Windows | `FoxDash.exe` | 双击运行 |
-| macOS | `Fox Dash.dmg` | 拖入 Applications（未签名包：右键→打开） |
+| Windows | `Fox.Dash.exe` | 双击运行 |
+| macOS | `Fox.Dash.dmg` | 拖入 Applications（未签名包：右键→打开） |
 | iPhone / iPad | `FoxDash.ipa` | 侧载（AltStore/Sideloadly）；上架 App Store 准备中 |
 | Android | `FoxDash.apk` | arm64，允许未知来源安装 |
 
