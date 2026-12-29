@@ -55,3 +55,8 @@
 - **iPhone 120Hz 根因**: `rendering_method.mobile` 原为 gl_compatibility (iPhone 上 Compatibility 渲染器锁 60Hz) → 手机分支改 `"mobile"` (Metal) + 显式 `display/window/ios/allow_high_refresh_rate=true` (Godot 据此加 `CADisableMinimumFrameDurationOnPhone`)。
 - **机内监测**: 手机端 fps/hz 标签 (启动 6s 自动隐藏; env `FOX_FPS=1` 常显); 双端 print 监测行。
 - **注意**: Low Power Mode 封顶 60 (屏幕同步降 60), 属系统策略; 过热也会降刷新率。
+## v8.1 Web 导出 (浏览器即玩)
+- Godot 4 **mono 编辑器不支持导 Web** (C# 限制报错); 本工程纯 GDScript, 用标准版 4.7.stable 编辑器导出
+- preset.4 = Web; 导出目标目录 `export/web/` 必须预先存在, 否则报"目标文件夹不存在"
+- 产物 ~85MB (index.wasm 39.5MB + index.pck 49MB); 仓库副本 `fox-dash/docs/web/` 由 GitHub Pages 直接服务
+- 模板: 标准版编辑器读 `~/Library/Application Support/Godot/export_templates/4.7.stable/` (web_*.zip 需自行从 tpz 解出)
