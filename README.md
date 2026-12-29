@@ -15,6 +15,7 @@ A pixel-art runner. Guide the snow fox across the tundra: tap/space to jump, rel
 | macOS | `Fox.Dash.dmg` | 拖入 Applications（未签名包：右键→打开） |
 | iPhone / iPad | `FoxDash.ipa` | 侧载（AltStore/Sideloadly）；上架 App Store 准备中 |
 | Android | `FoxDash.apk` | arm64，允许未知来源安装 |
+| 浏览器 | [▶ Play in browser](https://yhd-andy.github.io/fox-dash/web/index.html) / `Fox.Dash.Web.zip` | 免安装即玩（桌面+手机浏览器） |
 
 Releases: <https://github.com/YHD-Andy/fox-dash/releases/tag/v1.0>
 Web page: <https://yhd-andy.github.io/fox-dash/>
